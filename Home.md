@@ -218,7 +218,7 @@
 这两个步骤是相辅相成的，**上面的分析可以帮助我们更好的理清模型之间的关系，而下面的模型表达可以提升我们代码的复用度和业务语义表达能力**。
 
 其过程如下图所示：  
-![image.png](https://ata2-img.cn-hangzhou.oss-pub.aliyun-inc.com/f1c493f72182e3ca5eb947278ae92ada.png "image.png")
+![image.png](http://p.ananas.chaoxing.com/star3/origin/be8a7fcc2d2ae7e9257e8cc87711c777.png "image.png")
 
 使用这种上下结合的方式，我们就有可能在面对任何复杂的业务场景，都能写出干净整洁、易维护的代码。
 
