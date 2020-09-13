@@ -201,7 +201,7 @@
 ---------
 
 通过上面的案例，我们可以看到**有过程分解要好于没有分解**，**过程分解+对象模型要好于仅仅是过程分解**。对于商品上架这个case，如果采用过程分解+对象模型的方式，最终我们会得到一个如下的系统结构：  
-![image.png](http://p.ananas.chaoxing.com/star3/origin/daa6bfee172d86136986f075f4b8ec25.png "image.png")
+![image.png](http://p.ananas.chaoxing.com/star3/origin/d880fa9b78a3028aa7802541d51cdaeb.png "image.png")
 
 写复杂业务的方法论
 =========
