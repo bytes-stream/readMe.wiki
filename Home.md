@@ -137,7 +137,7 @@
 看到了吗，这就是商品上架这个复杂业务的业务流程。需要流程引擎吗？不需要，需要设计模式支撑吗？也不需要。对于这种业务流程的表达，简单朴素的组合方法模式（Composed Method）是再合适不过的了。
 
 因此，在做过程分解的时候，我建议工程师不要把太多精力放在工具上，放在设计模式带来的灵活性上。而是应该多花时间在对问题分析，结构化分解，最后通过合理的抽象，形成合适的阶段（Phase）和步骤（Step）上。  
-![image.png](https://ata2-img.cn-hangzhou.oss-pub.aliyun-inc.com/ffdb2e5b4fca9492a9461b39e6ae8897.png "image.png")
+![image.png](https://p.ananas.chaoxing.com/star3/origin/5a3fb61179141045b249dd117488d036.png "image.png")
 
 过程分解后的两个问题
 ----------
