@@ -248,7 +248,7 @@
 通过实践，**我发现这种循序渐进的能力下沉策略，应该是一种更符合实际、更敏捷的方法。因为我们承认模型不是一次性设计出来的，而是迭代演化出来的。**
 
 下沉的过程如下图所示，假设两个use case中，我们发现uc1的step3和uc2的step1有类似的功能，我们就可以考虑让其下沉到Domain层，从而增加代码的复用性。  
-![image.png](https://ata2-img.cn-hangzhou.oss-pub.aliyun-inc.com/3d16159d951560bd0006cfe71083e67b.png "image.png")
+![image.png](https://p.ananas.chaoxing.com/star3/origin/8dfd9e9fdb55046557aeb8accf4acce0.png "image.png")
 
 **指导下沉有两个关键指标：代码的复用性和内聚性**。
 
