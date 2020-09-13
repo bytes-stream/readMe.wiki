@@ -19,7 +19,7 @@
 ----
 
 简单的介绍下业务背景，零售通是给线下小店供货的B2B模式，我们希望通过数字化重构传统供应链渠道，提升供应链效率，为新零售助力。阿里在中间是一个平台角色，提供的是Bsbc中的service的功能。  
-![image.png](http://pan-yz.chaoxing.com/preview/showpreview_512042497039511552.html?v=1600010166000 "image.png")
+![image.png](http://imageproxy.chaoxing.com/0x0,q15,jpeg,sXUG5T6M-Jprj-ftbzEzsSqA2PsHqpjNZnrrcbNh9bM4/http://p.ananas.chaoxing.com/star3/origin/103a5d28366240c01dd4ef60bf643bc5.png" image.png")
 
 在商品域，运营会操作一个“上架”动作，上架之后，商品就能在零售通上面对小店进行销售了。**是零售通业务非常关键的业务操作之一，因此涉及很多的数据校验和关联操作**。
 
