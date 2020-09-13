@@ -1,16 +1,6 @@
- 
-
-复杂性应对之道 - 领域建模-阿里云开发者社区
-=======================
-
-[开发者社区](/)\> [开发与运维](/group/othertech)\> 正文
-
 复杂性应对之道 - 领域建模
 ==============
 
-[ali-frank](/profile/zs6xuwva43ofy) 2018-04-16 4507浏览量
-
-**简介：** \# 什么时候需要领域建模 软件的世界里没有银弹，是用\[事务脚本\](https://martinfowler.com/eaaCatalog/transactionScript.html)还是\[领域模型\](https://martinfowler.com/eaaCatalog/domainModel.html)没有对错之分，关键看是否合适。就像自营和平台哪个模式更好？答案是都很好，所以亚马逊可以有三
 
 什么时候需要领域建模
 ==========
