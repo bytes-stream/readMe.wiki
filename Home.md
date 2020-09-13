@@ -195,7 +195,7 @@
     }  
 
 有没有发现，使用模型的表达要清晰易懂很多，而且也不需要做关于组合品的判断了，因为我们在系统中引入了更加贴近现实的对象模型（CombineBackOffer继承BackOffer），通过对象的多态可以消除我们代码中的大部分的if-else。  
-![image.png](https://ata2-img.cn-hangzhou.oss-pub.aliyun-inc.com/1a3747ff957ff032e447d07aded4c777.png "image.png")
+![image.png](http://p.ananas.chaoxing.com/star3/origin/4e3ef8d77667986df38397099ff1bb2c.png "image.png")
 
 过程分解+对象模型
 ---------
