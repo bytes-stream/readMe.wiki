@@ -34,7 +34,7 @@
 说实话，能想到分而治之的工程师，已经做的不错了，至少比没有分治思维要好很多。我也见过复杂程度相当的业务，连分解都没有，就是一堆方法和类的堆砌。
 
 不过，这里存在一个问题：即很多同学过度的依赖工具或是辅助手段来实现分解。比如在我们的商品域中，类似的分解手段至少有3套以上，有自制的流程引擎，有依赖于数据库配置的流程处理：  
-![image.png](https://ata2-img.cn-hangzhou.oss-pub.aliyun-inc.com/f9cc8593e687fd83a2c57c917538c4e8.png "image.png")
+![image.png](http://p.ananas.chaoxing.com/star3/origin/7144eb91fc7e0bf068361e3f40eac963.png "image.png")
 
 本质上来讲，这些辅助手段做的都是一个pipeline的处理流程，没有其它。因此，我建议此处最好保持KISS（Keep It Simple and Stupid），即**最好是什么工具都不要用，次之是用一个极简的Pipeline模式，最差是使用像流程引擎这样的重方法**。
 
