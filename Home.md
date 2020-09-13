@@ -24,7 +24,7 @@
 在商品域，运营会操作一个“上架”动作，上架之后，商品就能在零售通上面对小店进行销售了。**是零售通业务非常关键的业务操作之一，因此涉及很多的数据校验和关联操作**。
 
 针对上架，一个简化的业务流程如下所示：  
-![image.png](https://ata2-img.cn-hangzhou.oss-pub.aliyun-inc.com/dcd4646f4596dfcc9204005e13626893.png "image.png")
+![image.png](https://p.ananas.chaoxing.com/star3/origin/dbc6fffde0ca9a827ef2be97cafba947.png "image.png")
 
 过程分解
 ----
