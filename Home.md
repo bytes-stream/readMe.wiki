@@ -290,7 +290,7 @@
 业务技术面对的问题域变化更多、面对的人更加庞杂。而底层技术面对的问题域更加稳定、但对技术的要求更加深。比如，如果你需要去开发Pandora，你就要对Classloader有更加深入的了解才行。
 
 但是，不管是业务技术还是底层技术人员，有一些思维和能力都是共通的。比如，**分解问题的能力，抽象思维，结构化思维**等等。  
-![image.png](https://ata2-img.cn-hangzhou.oss-pub.aliyun-inc.com/6e0c7910d80ba7d525ccc39fe02b42f2.png "image.png")
+![image.png](http://p.ananas.chaoxing.com/star3/origin/22edf6b83edcf466def0a898d8ebd333.png "image.png")
 
 用我的话说就是：**“做不好业务开发的，也做不好技术底层开发，反之亦然。业务开发一点都不简单，只是我们很多人把它做“简单”了**
 
